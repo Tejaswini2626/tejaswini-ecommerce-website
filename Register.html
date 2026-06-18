@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Register</title>
+</head>
+<body>
+    <section class="top-txt">
+        <div class="head container">
+            <div class="head-txt">
+                <p>Free shipping, 30-day return or refund guarantee.</p>
+            </div>
+        </div>
+    </section>
+
+    <header>
+        <nav class="navbar">
+            <div class="navbar-container">
+                <input type="checkbox" name="" id="checkbox">
+                <div class="hamburger-lines">
+                    <span class="line line1"></span>
+                    <span class="line line2"></span>
+                    <span class="line line3"></span>
+                </div>
+                <ul class="menu-items">
+                    <li><a href="index.html#home">Home</a></li>
+                    <li><a href="index.html#sellers">Shop</a></li>
+                    <li><a href="index.html#news">Blog</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+                <div class="logo">
+                    <img src="B1.png" alt="image" width="120PX">
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="center-text">
+        <div class="container_1">
+            <h3>REGISTER</h3>
+            <p>Please enter your details to register.</p>
+            <!-- Register Form with IDs for JavaScript -->
+            <form id="registration-form">
+                <div class="form-group">
+                    <label for="name">Username</label>
+                    <input type="text" id="username" placeholder="Enter your username" required><br>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" placeholder="Enter your password" required><br>
+                </div>
+
+                <div class="form-group">
+                    <label>Gender:</label>
+                    <div class="gender-options">
+                        <input type="radio" id="male" name="gender" value="male">
+                        <label for="male">Male</label>
+                        <input type="radio" id="female" name="gender" value="female">
+                        <label for="female">Female</label>
+                    </div><br>
+                </div>
+
+                <button type="submit">Register</button><br>
+            </form>
+            <p class="message">Already registered? <a href="/login.html">Login</a></p>
+        </div>
+    </div>
+
+    <!-- Include JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
+
+

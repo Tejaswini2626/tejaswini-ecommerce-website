@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buy Now</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class=" top-txt ">
+        <div class="head container ">
+            <div class="head-txt ">
+                <p>Free shipping, 30-day return or refund guarantee.</p>
+            </div>
+        </div>
+    </section>
+    <header>
+        <nav class="navbar">
+            <div class="navbar-container">
+                <input type="checkbox" name="" id="checkbox">
+                <div class="hamburger-lines">
+                    <span class="line line1"></span>
+                    <span class="line line2"></span>
+                    <span class="line line3"></span>
+                </div>
+                <ul class="menu-items">
+                    <li><a href="index.html#home">Home</a></li>
+                    <li><a href="index.html#sellers">Shop</a></li>
+                    <li><a href="index.html#news">Blog</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+                <div class="logo">
+                    <img src="B1.png" alt=" image" width="120PX">
+                </div>
+            </div>
+        </nav>
+    </header>
+
+<div class="center-text">  
+    <div class="container_1">
+    <h1>Enter Your Details</h1>
+    <section class="container">
+   <!--<img id="productImage" class="product-image" src="" alt="Product Image">-->
+    <div class="product-info">
+        <h2>Product: <span id="product-name"></span></h2>
+        <h2>Price: Rs <span id="product-price"></span></h2>
+    </div>
+</div>
+    </section>
+    <div class="container_2">
+    <section class="customer-details">
+        <form id="customer-form">
+            <div class="form-group">
+              <label for="name">Name:</label>
+              <input type="text" id="name" name="name" required><br>
+            </div>
+            <div class="form-group">
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required><br>
+            </div>
+            <div class="form-group">
+                <label for="phone">Phone no:</label>
+                <input type="number" id="phone" name="phone" required><br>
+                </div>
+            <div class="form-group">
+            <label for="address">Shipping Address:</label>
+            <textarea id="address" name="address" required></textarea><br>
+        </div>
+        <div class="form-group">
+            <label for="size">Size:</label>
+            <select id="size" name="size">
+                <option value=""> size/lenght</option>
+                <option value="7">7</option>
+                <option value="8">8</option>
+                <option value="9">9</option>
+                <option value="10">10</option>
+                <option value="11">11</option>
+                <option value="12">12</option>
+                <option value="s">S</option>
+                <option value="m">M</option>
+                <option value="l">L</option>
+                <option value="xl">XL</option>
+                <option value="xxl">XXL</option>
+                <option value="xxxl">XXXL</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label for="paymentmethod">Payment Method:</label>
+            <select id="paymentmethod" name="paymentmethod">
+                <option value="COD">Cash On Delivery</option>
+            </select>
+        </div>
+            <button type="submit">Place Order</button>
+        </form>
+    </section>
+</div>
+
+    <div id="confirmation" >
+        <h3>Order Confirmation</h3>
+        <p id="order-summary"></p>
+        <h2>Thank you..! Visit Again</h2>
+        
+    </div>
+</div>
+    <script src="script.js"></script>
+</body>
+</html>
